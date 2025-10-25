@@ -1,0 +1,46 @@
+🎯 GUIA RÁPIDO - ADICIONAR SUAS IMAGENS
+
+═══════════════════════════════════════════════════════
+
+📂 PASSO 1: ORGANIZAR ARQUIVOS
+
+Na pasta "imagens", salve suas 10 fotos com estes nomes:
+
+✅ card-contato.jpg              (1ª foto - card do Espaço Festa)
+✅ vestido-dourado-bordado.jpg   (2ª foto - vestido dourado bordado)  
+✅ terno-azul-noivo.jpg          (3ª foto - terno azul detalhes)
+✅ terno-azul-completo.jpg       (4ª foto - terno azul com óculos)
+✅ terno-azul-lateral.jpg        (5ª foto - terno azul lateral)
+✅ terno-branco-elegante.jpg     (6ª foto - terno branco frontal)
+✅ terno-branco-perfil.jpg       (7ª foto - terno branco perfil)
+✅ conjunto-casal-marsala.jpg    (8ª foto - vestido marsala + terno)
+✅ vestido-azul-princesa.jpg     (9ª foto - vestido azul princesa)
+✅ vestido-rosa-festa.jpg        (10ª foto - vestido rosa com tiara)
+
+═══════════════════════════════════════════════════════
+
+⚡ PASSO 2: RESULTADO AUTOMÁTICO
+
+✨ As imagens já estão configuradas no código!
+✨ Galeria com 9 fotos na seção "Galeria de Trajes"  
+✨ Imagem hero usando o "conjunto-casal-marsala.jpg"
+✨ Lightbox para ampliar todas as fotos
+✨ Layout responsivo automático
+
+═══════════════════════════════════════════════════════
+
+🔧 COMO TESTAR:
+
+1. Salve as imagens com os nomes exatos acima
+2. Abra index.html no navegador  
+3. Veja suas fotos na galeria!
+4. Clique nas imagens para ampliar
+
+═══════════════════════════════════════════════════════
+
+💡 DICA: Se alguma imagem não aparecer, verifique:
+- Nome do arquivo está exato (com .jpg no final)
+- Arquivo está na pasta "imagens/"  
+- Não há espaços ou caracteres especiais no nome
+
+🎊 PRONTO! Seu site com galeria profissional!

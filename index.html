@@ -1,0 +1,1657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Espaço Festa – Aluguel de Trajes | Ribeirão Preto</title>
+    <meta name="description"
+        content="Espaço Festa – Aluguel de Trajes em Ribeirão Preto. Noivas, noivos e trajes de festa. Fale pelo WhatsApp e agende sua visita." />
+    <style>
+        :root {
+            --bg: #fefefe;
+            --card: #ffffff;
+            --card-hover: #fafafa;
+            --ink: #2d2d2d;
+            --muted: #6b7280;
+            --brand: #ff6b9d;
+            --brand-light: #ffb3d1;
+            --brand-dark: #e55a87;
+            --accent: #ffeaa7;
+            --line: #e5e7eb;
+            --line-light: #f3f4f6;
+            --radius: 12px;
+            --radius-lg: 20px;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --gradient: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background: white;
+            border-bottom: 1px solid var(--line);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .nav-logo {
+            font-size: 24px;
+            font-weight: 700;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            color: var(--muted);
+            padding: 8px 0;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--brand);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--gradient);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        header,
+        section,
+        footer {
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 24px;
+        }
+
+        /* Search Section */
+        .search-section {
+            background: var(--gradient);
+            color: white;
+            text-align: center;
+            padding: 80px 24px;
+            margin-bottom: 60px;
+        }
+
+        .search-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .search-title {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 700;
+            margin-bottom: 16px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .search-subtitle {
+            font-size: 18px;
+            margin-bottom: 32px;
+            opacity: 0.9;
+        }
+
+        .search-box {
+            display: flex;
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 20px 24px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .search-btn {
+            background: var(--brand-dark);
+            color: white;
+            border: none;
+            padding: 20px 32px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        .search-btn:hover {
+            background: #d14b7a;
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 40px;
+            align-items: center;
+            padding-top: 0;
+            padding-bottom: 80px;
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            background: var(--card-hover);
+        }
+
+        h1 {
+            font-size: clamp(32px, 4vw, 48px);
+            margin: 0 0 16px;
+            font-weight: 700;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        h2 {
+            font-size: clamp(24px, 3vw, 36px);
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 40px;
+            color: var(--ink);
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--gradient);
+            border-radius: 2px;
+        }
+
+        h3 {
+            color: var(--brand);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .muted {
+            color: var(--muted)
+        }
+
+        .row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 16px
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 24px;
+            border-radius: var(--radius);
+            border: none;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .btn-primary {
+            background: var(--gradient);
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            filter: brightness(1.1);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            filter: brightness(1.1);
+        }
+
+        .btn-instagram {
+            background: linear-gradient(135deg, #E4405F 0%, #C13584 100%);
+            color: white;
+            box-shadow: var(--shadow);
+        }
+
+        .btn-instagram:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            filter: brightness(1.1);
+        }
+
+        .btn-outline {
+            background: white;
+            color: var(--brand);
+            border: 2px solid var(--brand);
+        }
+
+        .btn-outline:hover {
+            background: var(--brand);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .kpi {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-top: 12px
+        }
+
+        .kpi span {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 8px 12px;
+            font-size: 14px;
+            font-weight: 500
+        }
+
+        .grid {
+            display: grid;
+            gap: 24px;
+            margin-top: 32px
+        }
+
+        .grid.videos {
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            max-width: 1200px;
+            margin: 32px auto 0;
+        }
+
+        .grid.gallery {
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            max-width: 1200px;
+            margin: 32px auto 0;
+        }
+
+        video {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            background: #f5f5f5
+        }
+
+        .thumb {
+            width: 100%;
+            height: 300px;
+            background-size: cover;
+            background-position: center;
+            cursor: pointer;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .thumb::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255, 107, 157, 0.1) 0%, rgba(229, 90, 135, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .thumb:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .thumb:hover::before {
+            opacity: 1;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 20px
+        }
+
+        @media (max-width:900px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .two-col {
+                grid-template-columns: 1fr
+            }
+
+            .grid.videos {
+                grid-template-columns: 1fr
+            }
+
+            .grid.gallery {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr))
+            }
+        }
+
+        .section-title {
+            font-size: 28px;
+            margin: 32px 0 16px;
+            text-align: center
+        }
+
+        .contact blockquote {
+            margin: 0;
+            padding: 0 0 8px 0;
+            color: var(--muted);
+            font-style: normal
+        }
+
+        footer {
+            padding-bottom: 48px;
+            color: var(--muted);
+            text-align: center
+        }
+
+        .config-box {
+            font-size: 12px;
+            background: #fff8;
+            border: 1px dashed var(--brand);
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 16px;
+            color: var(--muted)
+        }
+
+        .hero-image {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            max-height: 400px;
+            object-fit: cover
+        }
+
+        .brand-logo {
+            font-style: italic;
+            font-weight: 700
+        }
+
+        .address {
+            margin-top: 16px;
+            padding: 12px;
+            background: var(--brand-2);
+            border-radius: 8px;
+            border-left: 4px solid var(--brand)
+        }
+
+        .contact-card {
+            text-align: center
+        }
+
+        .contact-card h3 {
+            margin-bottom: 8px
+        }
+
+        /* Lightbox modal */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9)
+        }
+
+        .lightbox-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 90%;
+            max-height: 90%
+        }
+
+        .lightbox img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px
+        }
+
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer
+        }
+
+        .close:hover {
+            color: #ccc
+        }
+
+        /* Categories Section */
+        .categories {
+            padding: 80px 24px;
+            background: var(--line-light);
+        }
+
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .category-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+
+        .category-content {
+            padding: 24px;
+            text-align: center;
+        }
+
+        .category-content h3 {
+            margin: 0 0 8px 0;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .category-content p {
+            margin: 0 0 12px 0;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .category-badge {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .search-section {
+                padding: 60px 24px;
+            }
+
+            .search-box {
+                flex-direction: column;
+                border-radius: var(--radius);
+            }
+
+            .search-input {
+                border-bottom: 1px solid var(--line);
+            }
+
+            .search-btn {
+                border-radius: 0 0 var(--radius) var(--radius);
+            }
+
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr !important;
+                gap: 16px;
+            }
+        }
+
+        /* Why Choose Us Section */
+        .why-choose-us {
+            padding: 80px 24px;
+            background: white;
+        }
+
+        .why-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .why-subtitle {
+            font-size: 18px;
+            color: var(--muted);
+            margin-bottom: 50px;
+            font-style: italic;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: var(--radius-lg);
+            transition: all 0.3s ease;
+            background: var(--line-light);
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            background: white;
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .feature-item h3 {
+            margin: 0 0 15px 0;
+            font-size: 20px;
+            color: var(--ink);
+        }
+
+        .feature-item p {
+            color: var(--muted);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 80px 24px;
+            background: var(--line-light);
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .testimonial-content {
+            margin-bottom: 20px;
+        }
+
+        .stars {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-content p {
+            font-style: italic;
+            color: var(--muted);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .testimonial-author {
+            border-top: 1px solid var(--line);
+            padding-top: 15px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .testimonial-author strong {
+            color: var(--brand);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .testimonial-author span {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 80px 24px;
+            background: white;
+        }
+
+        .faq h2 {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 16px;
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            background: var(--line-light);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--brand-light);
+            color: white;
+        }
+
+        .faq-toggle {
+            font-size: 24px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            padding: 20px;
+        }
+
+        .faq-answer p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        /* ===== Reels Wall ===== */
+        #reelsShowcase {
+            padding: 80px 24px;
+            background: var(--line-light);
+        }
+
+        .reels-grid {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            max-width: 1200px;
+            margin: 32px auto 0;
+        }
+
+        .reel-card {
+            position: relative;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            background: #fff;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            cursor: pointer;
+            aspect-ratio: 9/16;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .reel-card:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .reel-card:hover .reel-card__skeleton::before {
+            transform: scale(1.2);
+        }
+
+        .reel-card__skeleton {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--brand-light) 0%, var(--brand) 50%, var(--brand-dark) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .reel-card__skeleton::before {
+            content: '▶️';
+            font-size: 32px;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            animation: pulse 2s infinite;
+        }
+
+        .reel-card__skeleton::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+
+            50% {
+                transform: scale(1.1);
+                opacity: 1;
+            }
+        }
+
+        .reel-card__badge {
+            position: absolute;
+            bottom: 8px;
+            left: 8px;
+            background: rgba(0, 0, 0, .7);
+            color: #fff;
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 600;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Modal */
+        .reels-modal {
+            position: fixed;
+            inset: 0;
+            display: none;
+            z-index: 1000;
+        }
+
+        .reels-modal.active {
+            display: block;
+        }
+
+        .reels-modal__backdrop {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .55);
+        }
+
+        .reels-modal__dialog {
+            position: relative;
+            z-index: 1;
+            max-width: min(420px, 90vw);
+            margin: 6vh auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 10px;
+            box-shadow: 0 20px 80px rgba(0, 0, 0, .35);
+        }
+
+        .reels-modal__close {
+            position: absolute;
+            top: 8px;
+            right: 10px;
+            border: 0;
+            background: #fff;
+            width: 32px;
+            height: 32px;
+            border-radius: 999px;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            font-size: 22px;
+            line-height: 32px;
+            z-index: 10;
+        }
+
+        .reels-modal__stage iframe,
+        .reels-modal__stage blockquote {
+            width: 100%;
+        }
+
+        .reels-modal__nav {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 8px;
+        }
+
+        .reels-modal__nav button {
+            border: 1px solid var(--line);
+            background: var(--brand-light);
+            color: white;
+            border-radius: 10px;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .reels-modal__nav button:hover {
+            background: var(--brand);
+            transform: translateY(-1px);
+        }
+
+        @media (max-width: 768px) {
+            .reels-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 12px;
+            }
+
+            .reels-modal__dialog {
+                margin: 2vh auto;
+                max-width: 95vw;
+            }
+        }
+    </style>
+
+    <!-- JSON-LD LocalBusiness -->
+    <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Espaço Festa – Aluguel de Trajes",
+    "address":{"@type":"PostalAddress","streetAddress":"Rua São Paulo, 814","addressLocality":"Ribeirão Preto","addressRegion":"SP","addressCountry":"BR"},
+    "telephone":"+55-16-3325-4734",
+    "url":"https://instagram.com/espacofestarp_",
+    "description":"Aluguel de trajes para noivas, noivos e festas em Ribeirão Preto"
+  }
+  </script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Espaço Festa</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#videos">Vídeos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Search Hero Section -->
+    <div class="search-section" id="inicio">
+        <div class="search-container">
+            <h1 class="search-title">Espaço Festa</h1>
+            <p class="search-subtitle">Aluguel de trajes para noivas, noivos e festas em Ribeirão Preto</p>
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="Procure por vestidos, ternos, acessórios...">
+                <button class="search-btn">Pesquisar</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="hero">
+        <div class="card">
+            <div class="config-box">💡 <strong>Para personalizar:</strong> Edite os dados no objeto
+                <strong>SITE_CONFIG</strong> (no final do código) para trocar WhatsApp, Instagram, vídeos e imagens.
+            </div>
+            <h1 style="font-size: 2rem;">Bem-vindos ao<br><span class="brand-logo">Espaço Festa</span></h1>
+            <p class="muted">Noivas, noivos e trajes de festa sob medida para o seu grande dia. Atendimento
+                personalizado com hora marcada em Ribeirão Preto.</p>
+            <div class="kpi">
+                <span id="kpi-posts">2.171 posts</span>
+                <span id="kpi-seguidores">16,3 mil seguidores</span>
+                <span id="kpi-seguindo">729 seguindo</span>
+            </div>
+            <div class="row">
+                <a class="btn btn-whatsapp" id="btn-wa-fem" target="_blank" rel="noopener">
+                    <span>�</span> WhatsApp Feminino
+                </a>
+                <a class="btn btn-whatsapp" id="btn-wa-masc" target="_blank" rel="noopener">
+                    <span>�</span> WhatsApp Masculino
+                </a>
+                <a class="btn btn-instagram" id="btn-ig" target="_blank" rel="noopener">
+                    <span>📸</span> Instagram
+                </a>
+            </div>
+            <div class="address">
+                <strong>📍 Endereço:</strong> Rua São Paulo, 814 – Ribeirão Preto/SP<br>
+                <strong>🕐 Horário:</strong> Sob agendamento
+            </div>
+        </div>
+        <div class="card">
+            <!-- Se você tiver o card de contato, use: src="imagens/card-contato.jpg" -->
+            <img src="imagens/conjunto-casal-marsala.jpg"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 800 520\'%3E%3Crect width=\'800\' height=\'520\' fill=\'%23f0d9df\'/%3E%3Ctext x=\'400\' y=\'240\' text-anchor=\'middle\' font-family=\'system-ui\' font-size=\'24\' fill=\'%23e7b5c6\'%3EEspaço Festa%3C/text%3E%3Ctext x=\'400\' y=\'280\' text-anchor=\'middle\' font-family=\'system-ui\' font-size=\'16\' fill=\'%23666\'%3EAluguel de Trajes%3C/text%3E%3C/svg%3E'"
+                alt="Espaço Festa – Aluguel de Trajes" class="hero-image">
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <h2>Descubra Nossos Trajes</h2>
+        <div class="categories-grid">
+            <div class="category-card" onclick="scrollToGallery()">
+                <div class="category-image"
+                    style="background: linear-gradient(135deg, #ff6b9d 0%, #ff8fab 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">
+                    👰
+                </div>
+                <div class="category-content">
+                    <h3>Vestidos de Noiva</h3>
+                    <p>Modelos exclusivos e elegantes para o seu grande dia</p>
+                    <div class="category-badge">50+ Modelos</div>
+                </div>
+            </div>
+
+            <div class="category-card" onclick="scrollToGallery()">
+                <div class="category-image"
+                    style="background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">
+                    🤵
+                </div>
+                <div class="category-content">
+                    <h3>Ternos Masculinos</h3>
+                    <p>Sofisticação e elegância para noivos</p>
+                    <div class="category-badge">30+ Modelos</div>
+                </div>
+            </div>
+
+            <div class="category-card" onclick="scrollToGallery()">
+                <div class="category-image"
+                    style="background: linear-gradient(135deg, #ffa726 0%, #fb8c00 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">
+                    ✨
+                </div>
+                <div class="category-content">
+                    <h3>Acessórios</h3>
+                    <p>Detalhes que fazem toda a diferença</p>
+                    <div class="category-badge">100+ Itens</div>
+                </div>
+            </div>
+
+            <div class="category-card" onclick="scrollToGallery()">
+                <div class="category-image"
+                    style="background: linear-gradient(135deg, #ab47bc 0%, #8e24aa 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px;">
+                    🎉
+                </div>
+                <div class="category-content">
+                    <h3>Roupas para Festa</h3>
+                    <p>Elegância para madrinhas e convidadas</p>
+                    <div class="category-badge">40+ Opções</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="why-container">
+            <h2>Por que escolher o Espaço Festa?</h2>
+            <p class="why-subtitle">Mais de 15 anos transformando sonhos em realidade</p>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">👗</div>
+                    <h3>Coleção Exclusiva</h3>
+                    <p>Mais de 200 peças únicas, sempre renovadas com as últimas tendências da moda nupcial</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">✂️</div>
+                    <h3>Ajustes Perfeitos</h3>
+                    <p>Equipe especializada em ajustes sob medida para o caimento perfeito em cada cliente</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🕐</div>
+                    <h3>Atendimento VIP</h3>
+                    <p>Agendamento exclusivo com consultora especializada para uma experiência personalizada</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📍</div>
+                    <h3>Localização Prime</h3>
+                    <p>No coração de Ribeirão Preto, fácil acesso e estacionamento para sua comodidade</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>Preço Justo</h3>
+                    <p>Melhor custo-benefício da região, sem comprometer a qualidade e elegância</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Satisfação Garantida</h3>
+                    <p>Milhares de noivos satisfeitos e eventos inesquecíveis ao longo de nossa trajetória</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reelsShowcase">
+        <h2 class="section-title">📱 Reels • Novidades do Instagram</h2>
+        <div class="reels-grid" id="reelsGrid"></div>
+
+        <!-- Modal do player -->
+        <div class="reels-modal" id="reelsModal" aria-hidden="true">
+            <div class="reels-modal__backdrop" data-close></div>
+            <div class="reels-modal__dialog" role="dialog" aria-modal="true" aria-label="Reels">
+                <button class="reels-modal__close" type="button" title="Fechar" data-close>&times;</button>
+                <div class="reels-modal__stage" id="reelsStage">
+                    <!-- o embed do Instagram entra aqui quando clica -->
+                </div>
+                <div class="reels-modal__nav">
+                    <button id="prevReel" type="button" title="Anterior">&#10094;</button>
+                    <button id="nextReel" type="button" title="Próximo">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <h2>❤️ O que nossos clientes dizem</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Experiência incrível! O vestido ficou perfeito e o atendimento foi excepcional. Realizaram meu
+                        sonho!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <strong>Marina Silva</strong>
+                    <span>Noiva 2024</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Terno impecável e ajustes perfeitos. Recomendo para todos os noivos! Profissionalismo nota 10."
+                    </p>
+                </div>
+                <div class="testimonial-author">
+                    <strong>Ricardo Santos</strong>
+                    <span>Noivo 2024</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Toda minha família alugou no Espaço Festa. Qualidade, variedade e preço justo. Simplesmente
+                        perfeito!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <strong>Ana Paula</strong>
+                    <span>Madrinha 2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>📸 Galeria de Trajes</h2>
+        <p
+            style="text-align: center; color: var(--muted); margin-bottom: 40px; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Conheça nossa coleção exclusiva de vestidos de noiva, ternos masculinos e trajes para festa.
+            Cada peça é cuidadosamente selecionada para o seu grande dia.
+        </p>
+        <div class="grid gallery" id="galleryGrid">
+            <!-- Imagens serão carregadas via JavaScript -->
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <h2>❓ Perguntas Frequentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Como funciona o aluguel de trajes?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Agende uma visita pelo WhatsApp, escolha sua peça, fazemos os ajustes necessários e você retira
+                        próximo à data do evento. Simples e prático!</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Qual a antecedência mínima para alugar?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Recomendamos pelo menos 30 dias de antecedência para garantir disponibilidade e tempo hábil para
+                        ajustes.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Os ajustes estão inclusos no aluguel?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Sim! Ajustes básicos como barra e cintura estão inclusos. Ajustes mais complexos podem ter custo
+                        adicional.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Posso experimentar antes de alugar?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Claro! Nossa consultora te ajudará a escolher e experimentar várias opções até encontrar a peça
+                        perfeita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2 class="section-title">💬 Fale Conosco</h2>
+        <div class="two-col">
+            <div class="card contact-card">
+                <h3>👰 Atendimento Feminino</h3>
+                <blockquote>
+                    <strong>Telefone:</strong> (16) 3325-4734<br>
+                    <strong>WhatsApp:</strong> (16) 99195-2586
+                </blockquote>
+                <a class="btn btn-whatsapp" id="waFem2" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+            </div>
+            <div class="card contact-card">
+                <h3>🤵 Atendimento Masculino</h3>
+                <blockquote>
+                    <strong>Telefone:</strong> (16) 3904-9239<br>
+                    <strong>WhatsApp:</strong> (16) 99168-9938
+                </blockquote>
+                <a class="btn btn-whatsapp" id="waMasc2" target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="card">
+            <h3>Espaço Festa – Aluguel de Trajes</h3>
+            <p><strong>📍 Endereço:</strong> Rua São Paulo, 814 – Ribeirão Preto/SP</p>
+            <p><strong>🕐 Horário:</strong> Sob agendamento</p>
+            <p><strong>📱 Instagram:</strong> <a id="igLink" target="_blank" rel="noopener">@espacofestarp_</a></p>
+            <hr style="border:none;border-top:1px solid var(--line);margin:20px 0">
+            <p class="muted">Site institucional para apresentação — sem preços e sem vendas online.<br>
+                Desenvolvido para mostrar nossos trajes e facilitar o contato direto.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        /* ====== CONFIGURAÇÕES RÁPIDAS (edite aqui) ====== */
+        const SITE_CONFIG = {
+            instagramUser: "espacofestarp_",
+            whatsapp: {
+                feminino: "5516991952586",
+                masculino: "5516991689938"
+            },
+
+            // 🔥 NOVO: lista de Reels (somente o link do post/reel)
+            reels: [
+                "https://www.instagram.com/reel/DI4AaDSNkDE/",
+                "https://www.instagram.com/reel/DPyoI-bgG5U/",
+                "https://www.instagram.com/reel/DPq7EGfgCaQ/",
+                "https://www.instagram.com/reel/DPWvOEtgA0H/",
+                "https://www.instagram.com/reel/DPUXsVnD8b0/",
+                "https://www.instagram.com/reel/DOocWHJj5Jy/",
+                "https://www.instagram.com/reel/DOgp3W_AD3R/",
+                "https://www.instagram.com/reel/DOLmPlqgGGS/",
+                "https://www.instagram.com/reel/DN6lUe_j8wy/",
+                "https://www.instagram.com/reel/DNoR8diPPG6/",
+                "https://www.instagram.com/reel/DNoRt0WPzXn/",
+                "https://www.instagram.com/reel/DNoRjPKPrzI/",
+                "https://www.instagram.com/reel/DNoRb4CPHcK/",
+                "https://www.instagram.com/reel/DM0fzAzgVzE/"
+            ],
+
+            // se ainda quiser usar vídeos locais/YouTube, mantenha:
+            videos: [],
+            imagens: [
+                // 📸 SUAS IMAGENS - Salve os arquivos na pasta 'imagens/' com estes nomes:
+                "imagens/vestido-dourado-bordado.jpg",    // Vestido dourado com bordados luxuosos
+                "imagens/terno-azul-noivo.jpg",           // Terno azul marinho detalhe botões
+                "imagens/terno-azul-completo.jpg",        // Terno azul completo com óculos
+                "imagens/terno-azul-lateral.jpg",         // Terno azul vista lateral
+                "imagens/terno-branco-elegante.jpg",      // Terno branco/bege frontal
+                "imagens/terno-branco-perfil.jpg",        // Terno branco vista de perfil
+                "imagens/conjunto-casal-marsala.jpg",     // Vestido marsala + terno harmonioso
+                "imagens/vestido-azul-princesa.jpg",      // Vestido azul estilo princesa
+                "imagens/vestido-rosa-festa.jpg"          // Vestido rosa com tiara brilhante
+
+                // 💡 Para adicionar mais imagens, acrescente linha com: "imagens/nome-da-foto.jpg",
+            ],
+            kpis: {
+                posts: "2.171 posts",
+                seguidores: "16,3 mil seguidores",
+                seguindo: "729 seguindo"
+            }
+        };
+        /* ================================================ */
+
+        // Configurar links do Instagram
+        const igUrl = `https://instagram.com/${SITE_CONFIG.instagramUser}`;
+        document.getElementById("btn-ig").href = igUrl;
+        document.getElementById("igLink").href = igUrl;
+        document.getElementById("igLink").textContent = `@${SITE_CONFIG.instagramUser}`;
+
+        // Configurar links do WhatsApp
+        const waFem = `https://wa.me/${SITE_CONFIG.whatsapp.feminino}?text=Olá! Gostaria de saber mais sobre o aluguel de trajes femininos.`;
+        const waMasc = `https://wa.me/${SITE_CONFIG.whatsapp.masculino}?text=Olá! Gostaria de saber mais sobre o aluguel de trajes masculinos.`;
+
+        document.getElementById("btn-wa-fem").href = waFem;
+        document.getElementById("btn-wa-masc").href = waMasc;
+        document.getElementById("waFem2").href = waFem;
+        document.getElementById("waMasc2").href = waMasc;
+
+        // Atualizar KPIs do Instagram
+        document.getElementById("kpi-posts").textContent = SITE_CONFIG.kpis.posts;
+        document.getElementById("kpi-seguidores").textContent = SITE_CONFIG.kpis.seguidores;
+        document.getElementById("kpi-seguindo").textContent = SITE_CONFIG.kpis.seguindo;
+
+
+
+        // Função para renderizar galeria de imagens
+        function renderGallery() {
+            const gGrid = document.getElementById("galleryGrid");
+
+            if (SITE_CONFIG.imagens.length === 0) {
+                gGrid.innerHTML = '<div class="card" style="grid-column: 1/-1; text-align:center; color:var(--muted);">🖼️ Adicione imagens editando a lista <strong>SITE_CONFIG.imagens</strong> no código</div>';
+                return;
+            }
+
+            SITE_CONFIG.imagens.forEach((url, index) => {
+                const div = document.createElement("div");
+                div.className = "thumb";
+                div.style.backgroundImage = `url('${url}')`;
+                div.title = `Clique para ampliar - Imagem ${index + 1}`;
+                div.onclick = () => openLightbox(url);
+                gGrid.appendChild(div);
+            });
+        }
+
+        // Sistema de Lightbox para ampliar imagens
+        function openLightbox(src) {
+            const lightbox = document.getElementById("lightbox");
+            const lightboxImg = document.getElementById("lightbox-img");
+            lightboxImg.src = src;
+            lightbox.style.display = "block";
+        }
+
+        function closeLightbox() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+
+        // Event listeners para o lightbox
+        document.querySelector(".close").onclick = closeLightbox;
+        document.getElementById("lightbox").onclick = function (e) {
+            if (e.target === this) closeLightbox();
+        };
+
+        // Tecla ESC para fechar lightbox
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") closeLightbox();
+        });
+
+        // Funcionalidade da busca
+        function handleSearch() {
+            const searchInput = document.querySelector('.search-input');
+            const searchTerm = searchInput.value.toLowerCase().trim();
+
+            if (searchTerm) {
+                // Scroll para a galeria
+                document.getElementById('galeria').scrollIntoView({ behavior: 'smooth' });
+
+                // Simular filtro visual (placeholder)
+                const galleryGrid = document.getElementById('galleryGrid');
+                if (galleryGrid.children.length > 0) {
+                    // Destacar que a busca foi realizada
+                    galleryGrid.style.opacity = '0.7';
+                    setTimeout(() => {
+                        galleryGrid.style.opacity = '1';
+                    }, 300);
+                }
+
+                // Mostrar termo pesquisado
+                console.log(`Pesquisando por: ${searchTerm}`);
+            }
+        }
+
+        // Função para scroll até a galeria (usada nos cards de categoria)
+        function scrollToGallery() {
+            document.getElementById('galeria').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        // Animações de entrada quando elementos ficam visíveis
+        function animateOnScroll() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observar elementos que devem animar
+            document.querySelectorAll('.category-card, .feature-item, .testimonial-card').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        }
+
+        // Função para toggle do FAQ
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+
+            // Fechar todos os outros FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Abrir o FAQ clicado se não estava ativo
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }        // Event listeners para busca
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchBtn = document.querySelector('.search-btn');
+            const searchInput = document.querySelector('.search-input');
+
+            searchBtn.addEventListener('click', handleSearch);
+            searchInput.addEventListener('keypress', function (e) {
+                if (e.key === 'Enter') {
+                    handleSearch();
+                }
+            });
+
+            // Inicializar componentes
+            renderGallery();
+
+            // Inicializar animações
+            setTimeout(animateOnScroll, 100);
+        });
+
+        // Smooth scroll para links internos (se houver)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        console.log("🎉 Site do Espaço Festa carregado com sucesso!");
+        console.log("📝 Para personalizar, edite o objeto SITE_CONFIG no código");
+    </script>
+
+    <script>
+        // Carrega o script do Instagram apenas quando necessário
+        let igScriptReady = false;
+        function ensureInstagramScript(cb) {
+            if (igScriptReady) { cb && cb(); return; }
+            const s = document.createElement("script");
+            s.async = true; s.src = "https://www.instagram.com/embed.js";
+            s.onload = () => { igScriptReady = true; cb && cb(); };
+            document.body.appendChild(s);
+        }
+
+        (function initReels() {
+            const grid = document.getElementById('reelsGrid');
+            if (!grid || !SITE_CONFIG.reels || SITE_CONFIG.reels.length === 0) return;
+
+            // cria cards leves (com skeleton) e só abre o embed no modal
+            SITE_CONFIG.reels.forEach((url, idx) => {
+                const clean = url.split('?')[0]; // remove utm
+                const card = document.createElement('button');
+                card.className = 'reel-card';
+                card.setAttribute('type', 'button');
+                card.setAttribute('aria-label', 'Assistir Reels');
+                // skeleton
+                const sk = document.createElement('div');
+                sk.className = 'reel-card__skeleton';
+                card.appendChild(sk);
+                // badge IG
+                const b = document.createElement('span');
+                b.className = 'reel-card__badge';
+                b.textContent = 'Reels do Instagram';
+                card.appendChild(b);
+
+                card.addEventListener('click', () => openReel(idx));
+                grid.appendChild(card);
+            });
+
+            // Modal controls
+            const modal = document.getElementById('reelsModal');
+            const stage = document.getElementById('reelsStage');
+            const closeEls = modal.querySelectorAll('[data-close]');
+            closeEls.forEach(el => el.addEventListener('click', closeModal));
+            document.getElementById('prevReel').addEventListener('click', () => nav(-1));
+            document.getElementById('nextReel').addEventListener('click', () => nav(1));
+            let current = 0;
+
+            function openReel(i) {
+                current = (i + SITE_CONFIG.reels.length) % SITE_CONFIG.reels.length;
+                const link = SITE_CONFIG.reels[current].split('?')[0];
+                stage.innerHTML = `
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="${link}"
+                        data-instgrm-version="14"
+                        style="background:#FFF;border:0;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);padding:0;margin:0 auto;">
+                    </blockquote>`;
+                ensureInstagramScript(() => {
+                    if (window.instgrm && window.instgrm.Embeds) {
+                        window.instgrm.Embeds.process();
+                    }
+                });
+                modal.classList.add('active');
+                modal.setAttribute('aria-hidden', 'false');
+            }
+
+            function closeModal() {
+                modal.classList.remove('active');
+                modal.setAttribute('aria-hidden', 'true');
+                stage.innerHTML = ''; // remove o iframe para liberar memória
+            }
+            function nav(delta) { closeModal(); setTimeout(() => openReel(current + delta), 120); }
+
+            // ESC fecha
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+            });
+
+            // Lazy "preview": quando o card entra em viewport, adiciona um efeito sutil
+            const io = new IntersectionObserver(entries => {
+                entries.forEach(({ isIntersecting, target }) => {
+                    if (isIntersecting) {
+                        const skeleton = target.querySelector('.reel-card__skeleton');
+                        skeleton.style.transform = 'scale(1.02)';
+                        skeleton.style.transition = 'transform 0.3s ease';
+                        setTimeout(() => {
+                            skeleton.style.transform = 'scale(1)';
+                        }, 300);
+                        io.unobserve(target);
+                    }
+                });
+            }, { rootMargin: '100px' });
+            document.querySelectorAll('.reel-card').forEach(el => io.observe(el));
+        })();
+    </script>
+</body>
+
+</html>
